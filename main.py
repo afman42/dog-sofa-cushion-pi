@@ -430,19 +430,20 @@ def dog(c):
          ('Q', 468, 382, 438, 385), stroke=None)
     c.ellipse(438, 412, 30, 25, '#ffedbe')
     c.ellipse(517, 425, 30, 23, '#ffe7ad')
-    # Half-lidded eyes look up-left, well away from the ruined right cushion.
-    draw(c, '#fff5dc', ('M', 399, 350), ('Q', 417, 336, 440, 349),
-         ('Q', 434, 374, 414, 370), ('Q', 401, 366, 399, 350), width=4)
-    draw(c, '#fff5dc', ('M', 512, 343), ('Q', 534, 329, 557, 346),
-         ('Q', 549, 370, 529, 365), ('Q', 515, 362, 512, 343), width=4)
-    c.ellipse(412, 353, 8, 11, '#4f382d')
-    c.ellipse(525, 347, 8, 11, '#4f382d')
-    c.ellipse(409, 348, 2.5, 3, '#fffdf0')
-    c.ellipse(522, 342, 2.5, 3, '#fffdf0')
-    curve(c, ('M', 396, 349), ('Q', 417, 338, 442, 350), width=7)
-    curve(c, ('M', 509, 342), ('Q', 532, 332, 558, 347), width=7)
-    curve(c, ('M', 396, 325), ('Q', 409, 307, 433, 318), color='#81522e', width=7)
-    curve(c, ('M', 516, 313), ('Q', 541, 302, 557, 324), color='#81522e', width=7)
+    # Wide pale wedges to the right of both pupils make the averted gaze
+    # survive thumbnail reduction. Low lids keep the innocent look smug.
+    draw(c, '#fff5dc', ('M', 397, 350), ('Q', 420, 340, 447, 352),
+         ('Q', 438, 381, 416, 375), ('Q', 401, 371, 397, 350), width=4)
+    draw(c, '#fff5dc', ('M', 509, 343), ('Q', 534, 333, 560, 346),
+         ('Q', 551, 374, 529, 368), ('Q', 513, 365, 509, 343), width=4)
+    c.ellipse(408, 357, 7.5, 10, '#4f382d')
+    c.ellipse(520, 350, 7.5, 10, '#4f382d')
+    c.ellipse(405, 352, 2.5, 3, '#fffdf0')
+    c.ellipse(517, 345, 2.5, 3, '#fffdf0')
+    curve(c, ('M', 396, 350), ('Q', 420, 340, 447, 352), width=7)
+    curve(c, ('M', 508, 343), ('Q', 534, 333, 560, 346), width=7)
+    curve(c, ('M', 394, 322), ('Q', 405, 296, 433, 313), color='#81522e', width=7)
+    curve(c, ('M', 516, 310), ('Q', 542, 300, 558, 323), color='#81522e', width=7)
     draw(c, '#47362e', ('M', 440, 388), ('Q', 455, 377, 484, 386),
          ('Q', 495, 391, 485, 404), ('L', 466, 418),
          ('Q', 459, 422, 451, 414), ('L', 438, 402),
@@ -463,9 +464,12 @@ def dog(c):
           color='#a86b30', width=4)
     curve(c, ('M', 441, 505), ('Q', 490, 533, 546, 500),
           color='#fff0c2', width=7)
-    # The tiny alibi-ruining crown and ear puffs are drawn last, never hidden.
-    puff(c, 485, 259, 31, -.12)
-    puff(c, 644, 423, 21, .35)
+    # Oversized crown evidence breaks the head silhouette, legible at 128px.
+    c.ellipse(485, 267, 33, 8, '#a9753c', 65)
+    puff(c, 485, 252, 43, -.12)
+    curve(c, ('M', 507, 268), ('Q', 521, 276, 514, 289),
+          color='#fff9e9', width=5)
+    puff(c, 644, 423, 24, .35)
 
 
 def details(c):
