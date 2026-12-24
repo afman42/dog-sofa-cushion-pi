@@ -258,11 +258,11 @@ def sofa(c):
          ('Q', 847, 648, 817, 649), ('L', 560, 646),
          ('Q', 532, 641, 534, 612), ('L', 545, 531), width=7)
     curve(c, ('M', 560, 624), ('Q', 685, 645, 840, 622), color='#326e6b', width=4)
-    # Open black zig-zag, frayed fabric lips and a large burst of pale filling.
-    c.shape([(674, 547), (704, 560), (717, 542), (742, 564), (763, 546),
-             (775, 565), (811, 553), (799, 582), (826, 596), (797, 610),
-             (784, 632), (757, 609), (736, 626), (718, 606), (689, 614),
-             (702, 588), (677, 581)], '#233f3d', INK, 5)
+    # Broad dark rupture stays exposed around the pale stuffing at thumbnail size.
+    c.shape([(665, 536), (695, 550), (716, 527), (741, 551), (763, 530),
+             (782, 550), (825, 536), (814, 575), (841, 595), (812, 615),
+             (791, 644), (759, 620), (734, 642), (712, 620), (674, 634),
+             (687, 594), (665, 578)], '#1c3432', INK, 6)
     for x, y, s, t in ((731, 581, 24, -.2), (775, 583, 27, .3),
                         (809, 607, 25, -.3), (788, 627, 19, .3),
                         (835, 649, 23, .2)):
@@ -473,8 +473,10 @@ def dog(c):
 
 
 def details(c):
-    # Foreground evidence touches paw silhouette and overlaps the toe seam.
-    puff(c, 431, 878, 9, -.3)
+    # Stuffing caught between toes bridges the paw edge to its compressed puff.
+    curve(c, ('M', 433, 873), ('Q', 445, 882, 440, 895),
+          color='#fff9e9', width=6)
+    puff(c, 433, 871, 15, -.3)
     puff(c, 390, 900, 17, .2)
     puff(c, 472, 936, 26, -.2)
     puff(c, 551, 944, 16, .3)
